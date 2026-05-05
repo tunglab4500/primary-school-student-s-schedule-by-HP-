@@ -1,0 +1,6 @@
+{
+  "name": "Chronos - 時間分組小工具",
+  "description": "一個簡約直觀的工具，幫助你依據時間先後順序自動將任務或事件分組。",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
